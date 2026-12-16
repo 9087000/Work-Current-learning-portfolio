@@ -36,21 +36,24 @@ export function Experience({ p }) {
 }
 
 export function Projects({ p }) {
+  const card = (x) => (
+    <article className="card tilt" key={x.name}>
+      <div className={`badge${x.alt ? " alt" : ""}`}>{x.badge}</div>
+      {x.client && <p className="client">{x.client}</p>}
+      <h3>{x.name}</h3>
+      <p>{x.text}</p>
+      {x.small && <p className="sm">{x.small}</p>}
+      <Tags items={x.tags} />
+      {x.link && <a className="link-out" href={x.link} target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>}
+    </article>
+  );
   return (
     <>
-      <div className="cards">
-        {p.projects.map((x) => (
-          <article className="card tilt" key={x.name}>
-            <div className={`badge${x.alt ? " alt" : ""}`}>{x.badge}</div>
-            <h3>{x.name}</h3>
-            <p>{x.text}</p>
-            {x.small && <p className="sm">{x.small}</p>}
-            <Tags items={x.tags} />
-            {x.link && <a className="link-out" href={x.link} target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>}
-          </article>
-        ))}
-      </div>
-      <p className="note">Client work is under NDA, so the code samples here are my personal projects.</p>
+      <h3 className="group">Professional projects</h3>
+      <div className="cards">{p.workProjects.map(card)}</div>
+      <h3 className="group">Personal projects</h3>
+      <div className="cards">{p.projects.map(card)}</div>
+      <p className="note">Professional projects are summarised from my work history; confidential client details are left out.</p>
     </>
   );
 }
