@@ -1,0 +1,146 @@
+{
+  "name": "Mukul Vasanth S",
+  "title": "Technology Lead · Java Full Stack",
+  "email": "mukulvasanth@gmail.com",
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/mukul-vasanth-016791145/",
+    "github": "https://github.com/9087000",
+    "leetcode": "https://leetcode.com/u/mukulvasanth/"
+  },
+  "openTo": "Open to roles in Dubai · Abu Dhabi · Saudi Arabia & freelance projects",
+  "roles": [
+    "secure Spring Boot microservices",
+    "banking-grade REST APIs",
+    "Angular & React front ends",
+    "secure file-sharing platforms",
+    "MLOps pipelines (learning)"
+  ],
+  "lead": "Technology Lead at <b>Infosys</b> with <b>7+ years</b> in software, building secure <b>Java / Spring Boot</b> and <b>Angular</b> systems for banking clients <b>Citi</b> and <b>Truist</b>. Now extending that into <b>MLOps, data and AI</b>.",
+  "stats": [
+    { "value": 7, "suffix": "+", "label": "years in software" },
+    { "value": 4.2, "decimals": 1, "label": "yrs Java full stack" },
+    { "value": 3, "label": "things I'm learning now" }
+  ],
+  "about": [
+    "I'm a <b>Technology Lead at Infosys, Chennai</b>, with <b>7+ years in software</b> across banking, automotive, media and health-tech. For the last 4+ years I've built Java / Spring Boot and Angular applications, leading 3–4 developers on delivery for <b>Citi</b> and <b>Truist</b>.",
+    "My strength is <b>secure, production-grade APIs</b>: SAML SSO, JWT, MFA/OTP, HMAC-based CSRF controls and AES-GCM encryption, plus the debugging that keeps them healthy in production. I also test for <b>accessibility</b> (NVDA, axe). On the side I build <b>ZeroVault</b> and <b>LedgerLink</b>, and I'm growing into <b>MLOps, Python and AI</b>."
+  ],
+  "stack": ["Java 8/17/21","Spring Boot","Microservices","REST & OpenAPI","Angular","React","Kafka","PostgreSQL","Oracle","MySQL","Redis","Camunda 7","Docker","Kubernetes / OpenShift","Jenkins","AWS CloudWatch","Kibana","SonarQube"],
+  "experience": [
+    {
+      "role": "Technology Lead", "company": "Infosys · Chennai", "period": "Jan 2024 – Present",
+      "client": "Clients: Citi, Truist (banking)",
+      "points": [
+        "Build and support Java 17 / Spring Boot REST APIs and microservices for enterprise banking apps; lead 3–4 developers on delivery, design discussions and code reviews.",
+        "<b>Citi:</b> login, forgot-password and account-lock flows in Angular and Java; refactored federated SAML SSO and logoff for mobile and desktop.",
+        "Added HMAC-based CSRF checks and Angular HTTP interceptor changes for internet-facing requests; hardened cookies and sessions; AES-GCM encryption.",
+        "Fixed keyboard focus, modals and live-region announcements, verified with NVDA and axe.",
+        "<b>Truist:</b> Camunda 7 reporting APIs with filtering, latest-version retrieval and CSV export; solved out-of-memory and database-constraint defects.",
+        "Redis caching, Kafka topic subscriptions, and production debugging with CloudWatch, Kibana and OpenShift."
+      ],
+      "tags": ["Java 17","Spring Boot","Angular","SAML SSO","Camunda","Redis","Kafka","OpenShift"]
+    },
+    {
+      "role": "Software Developer", "company": "Hinduja Tech", "period": "Nov 2022 – Dec 2023",
+      "client": "Client: Renault Nissan (automotive)",
+      "points": [
+        "Built Spring Boot REST services and Angular modules; worked with Apigee API management.",
+        "Designed 14+ relational schemas with joins and indexes; automated PDF report generation with iText.",
+        "Refactored Java 8 code with Streams to improve maintainability and response time."
+      ],
+      "tags": ["Spring Boot","MySQL","Apigee","Angular","iText"]
+    },
+    {
+      "role": "Assistant System Engineer", "company": "Tata Consultancy Services", "period": "May 2021 – Nov 2022",
+      "client": "Client: NBCUniversal (media)",
+      "points": [
+        "Supported Spring MVC applications and resolved high-priority production incidents within SLA with global teams.",
+        "Migrated production data from Oracle to MySQL / MariaDB with validation and zero data loss; automated builds with Jenkins and Git."
+      ],
+      "tags": ["Spring MVC","Oracle → MariaDB","Jenkins"]
+    },
+    {
+      "role": "Junior Program Analyst", "company": "Deemsys Software Services", "period": "Sep 2019 – Apr 2021",
+      "client": "OrderNext Eats, Telemedicine (health-tech)",
+      "points": ["Developed Node.js REST APIs and responsive Angular / TypeScript modules for food-ordering and healthcare apps."],
+      "tags": ["Node.js","Angular","TypeScript"]
+    }
+  ],
+  "education": "M.B.A., Annamalai University (2021) · B.E. Electronics & Communication, Anna University (2019)",
+  "projects": [
+    {
+      "badge": "Personal project", "name": "ZeroVault",
+      "text": "Secure microservices file-sharing platform: authentication, user profiles, expiring links, single-use access tokens and audit events.",
+      "small": "JWT + refresh cookies, MFA/OTP, Kafka event flows, MinIO storage, Docker/Kubernetes and GCP experiments. Now being shaped into a loan-document portal.",
+      "tags": ["Java 21","Spring Boot 3","Kafka","PostgreSQL","MinIO","React"],
+      "link": "https://github.com/9087000"
+    },
+    {
+      "badge": "Personal project", "name": "LedgerLink",
+      "text": "Distributed order and transaction system built for data consistency and fault tolerance using Saga and event-sourcing patterns.",
+      "tags": ["Java 21","Spring Boot 3","Kafka","PostgreSQL","Kubernetes"],
+      "link": "https://github.com/9087000"
+    },
+    {
+      "badge": "Live", "name": "This portfolio",
+      "text": "React front end and a Spring Boot profile API in one container, deployed to Google Cloud Run through GitHub Actions.",
+      "tags": ["React","Spring Boot","Docker","Cloud Run","GitHub Actions"]
+    },
+    {
+      "badge": "Next", "alt": true, "name": "End-to-end MLOps pipeline",
+      "text": "Train a model, track experiments, package in Docker, serve through an API and monitor drift, built in public.",
+      "tags": ["Python","MLflow","Docker","CI/CD"]
+    }
+  ],
+  "problems": [
+    { "tag": "Finance · Loans", "title": "Lost, slow, unsafe loan paperwork",
+      "problem": "Borrowers email scans, files get lost, and staff chase documents for days.",
+      "solution": "On ZeroVault: resumable cloud upload with integrity checks, secure document fetch, role-based access and an audit trail.",
+      "solutionLabel": "What I'm building", "tags": ["Spring Boot","Cloud storage","Security","REST"] },
+    { "tag": "AI · Documents", "title": "Re-typing data from uploaded documents",
+      "problem": "Teams manually read IDs, statements and forms and key values into systems.",
+      "solution": "OCR plus an LLM to extract fields, flag low-confidence results for human review, and feed clean data to the backend.",
+      "solutionLabel": "What I'm exploring", "tags": ["Python","OCR","LLM APIs"] },
+    { "tag": "MLOps · Reliability", "title": "Models that silently get worse",
+      "problem": "A model works at launch, then data changes and accuracy decays with nobody noticing.",
+      "solution": "Experiment tracking, versioned models, containerised serving and drift alerts, wired into CI/CD.",
+      "solutionLabel": "What I'm exploring", "tags": ["MLflow","Docker","CI/CD","Monitoring"] },
+    { "tag": "Small business", "title": "Businesses with no real web presence",
+      "problem": "Local businesses and freelancers lose customers because they have no fast, professional site.",
+      "solution": "Design and ship lightweight sites and booking or enquiry flows, hosted free or cheaply, in days not months.",
+      "solutionLabel": "What I do", "tags": ["Web","Freelance","Free hosting"] }
+  ],
+  "pipeline": [
+    { "n": 1, "title": "Data", "sub": "SQL · pandas" },
+    { "n": 2, "title": "Train", "sub": "scikit-learn" },
+    { "n": 3, "title": "Track", "sub": "MLflow" },
+    { "n": 4, "title": "Deploy", "sub": "Docker · API" },
+    { "n": 5, "title": "Monitor", "sub": "drift · logs" }
+  ],
+  "learning": [
+    { "label": "Java & Spring Boot", "status": "strengthening", "value": 85 },
+    { "label": "Angular & React", "status": "deep dive", "value": 55 },
+    { "label": "Python & data science", "status": "learning", "value": 40 },
+    { "label": "MLOps", "status": "starting", "value": 30 },
+    { "label": "Cloud & AI / Claude certification", "status": "in progress", "value": 35 }
+  ],
+  "careers": [
+    { "pill": "Primary target", "hot": true, "title": "Senior Java / Spring Boot Engineer",
+      "text": "Deepen what I already own: system design, security, cloud and performance. Moves from feature owner to technical lead.",
+      "notes": ["Gap to close: SQL practice, DSA, system design", "Where: Dubai, Abu Dhabi, Saudi Arabia, remote"] },
+    { "pill": "Strong pivot", "title": "MLOps / ML Platform Engineer",
+      "text": "Closest AI role to a backend engineer: build the pipelines, serving and monitoring that put models into production.",
+      "notes": ["Builds on: APIs, Docker, CI/CD, cloud", "Gap to close: Python, ML basics, MLflow"] },
+    { "pill": "Exploring", "title": "Data Engineer",
+      "text": "Pipelines, warehouses and data quality. Reuses SQL and Java skills and is a common bridge into ML work.",
+      "notes": ["Builds on: Java, SQL, services", "Gap to close: Python, Spark, orchestration"] },
+    { "pill": "Side track", "title": "AI-enabled Full Stack / Freelance",
+      "text": "Ship client products that use LLMs: document tools, chat assistants and automation, built on Spring Boot and a modern front end.",
+      "notes": ["Builds on: freelance work, Angular / React", "Gap to close: prompt design, evaluation, cost control"] }
+  ],
+  "phases": [
+    { "label": "Now", "text": "Refresh Java & Spring Boot, SQL, DSA; finish ZeroVault loan use case" },
+    { "label": "Next", "text": "Python + data science, Angular & React depth, first MLOps pipeline" },
+    { "label": "Then", "text": "Cloud and Claude certification, senior role or MLOps move, grow freelance clients" }
+  ]
+}
